@@ -1646,5 +1646,21 @@
       "shares": 0,
       "checked_at": "2026-11-29T19:12:47.614358+00:00"
     }
+  },
+  {
+    "id": "2026-11-29_1913",
+    "kind": "ad",
+    "topic": "Handling water shut-off valve replacement inquiries during a service route",
+    "hook": "You're in a crawlspace. Phone rings.",
+    "format": "photo",
+    "photo": "bhagya-laxmi-jaP5ClBdIyU-unsplash.jpg",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": false,
+    "slot": "2026-11-29 12:00",
+    "posted_at": "2026-11-29T19:13:50.350546+00:00",
+    "instagram": "18651409498020864",
+    "facebook": "1455738530948421_122114806911536726"
   }
 ]

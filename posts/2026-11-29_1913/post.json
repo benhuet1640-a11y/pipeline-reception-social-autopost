@@ -1,0 +1,30 @@
+{
+  "topic": "Handling water shut-off valve replacement inquiries during a service route",
+  "hook_options": [
+    "You're in a crawlspace. Phone rings.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and do the job.",
+    "How many calls hit voicemail while you were on a job today?",
+    "Calls you missed this week that went to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "headline": "You're in a crawlspace. Phone rings.",
+  "caption": "You let it go to voicemail because your hands are full.\nBy the time you get back to the van, they've already called someone else.\nPipeline Reception answers every call 24/7 and books the job straight into your schedule. We can get you set up in a day.\nBook a demo at pipelinereception.com.\n\nHow many voicemails did you miss today?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor"
+  ],
+  "format": "photo",
+  "local": false,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "light",
+  "photo": "bhagya-laxmi-jaP5ClBdIyU-unsplash.jpg",
+  "slot": "2026-11-29 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "topic": "Handling water heater expansion tank replacement calls on a service route",
+  "hook_options": [
+    "You are sweating a new expansion tank in. Phone buzzes. Straight to voicemail.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and do the job.",
+    "How many calls hit voicemail while you were sweating pipe today?",
+    "Four calls you missed this week that went to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You are sweating a new expansion tank in. Phone buzzes. Straight to voicemail.",
+    "That caller doesn't leave a message. They just dial the next name on the map.",
+    "By the time you wipe the flux and check your messages, they are already booked with someone else.",
+    "Pipeline Reception answers your calls when your hands are full, handles the details, and puts the lead on your schedule.",
+    "We can set you up in a day so you never miss a job while you are under a tank. Book a demo at pipelinereception.com"
+  ],
+  "caption": "You miss the call while your hands are full.\nThey call the next guy on Google.\n\nHow many jobs do you think went to voicemail this week?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingcompany",
+    "#smallbusinessowner",
+    "#homeservices",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-11-30 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

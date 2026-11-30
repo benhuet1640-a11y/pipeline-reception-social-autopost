@@ -1662,5 +1662,21 @@
     "posted_at": "2026-11-29T19:13:50.350546+00:00",
     "instagram": "18651409498020864",
     "facebook": "1455738530948421_122114806911536726"
+  },
+  {
+    "id": "2026-11-30_0131",
+    "kind": "carousel",
+    "topic": "Handling PRV replacement calls during a service route",
+    "hook": "You're wrestling a seized pressure regulator. Phone rings. Straight to voicemail.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-11-29 18:00",
+    "posted_at": "2026-11-30T01:32:14.321109+00:00",
+    "instagram": "17889479142504921",
+    "facebook": "1455738530948421_122114871837536726"
   }
 ]

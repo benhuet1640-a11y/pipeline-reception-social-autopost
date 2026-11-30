@@ -1,0 +1,39 @@
+{
+  "topic": "Handling PRV replacement calls during a service route",
+  "hook_options": [
+    "You're wrestling a seized pressure regulator. Phone rings. Straight to voicemail.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and do the job.",
+    "How many calls hit voicemail while you were on a job today?",
+    "Four calls you missed this week that went to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're wrestling a seized pressure regulator. Phone rings. Straight to voicemail.",
+    "That homeowner wants their water pressure fixed right now. They aren't waiting for a callback in two hours.",
+    "They hang up and dial the next number on the search results. That's another four hundred bucks walking out the door.",
+    "Pipeline Reception answers every call 24/7, qualifies the lead, and books the job right into your schedule while you're under the sink. We can get you set up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Your tools are in the van.\nYour phone is in your pocket.\n\nHow many emergency PRV calls did you miss this week?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#homeservices",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-11-29 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

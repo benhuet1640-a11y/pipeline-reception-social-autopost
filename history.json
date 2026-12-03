@@ -1715,5 +1715,21 @@
       "shares": 0,
       "checked_at": "2026-12-03T13:35:10.626147+00:00"
     }
+  },
+  {
+    "id": "2026-12-03_1335",
+    "kind": "carousel",
+    "topic": "Handling hydronic heating circulator pump replacement calls in Squirrel Hill basements",
+    "hook": "You're in a tight Squirrel Hill basement wrestling with an old cast iron circulator pump. Phone rings. Straight to voicemail.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-03 08:30",
+    "posted_at": "2026-12-03T13:36:06.789102+00:00",
+    "instagram": "18391866748231767",
+    "facebook": "1455738530948421_122115987273536726"
   }
 ]

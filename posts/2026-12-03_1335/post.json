@@ -1,0 +1,41 @@
+{
+  "topic": "Handling hydronic heating circulator pump replacement calls in Squirrel Hill basements",
+  "hook_options": [
+    "You're in a tight Squirrel Hill basement. Phone rings. Straight to voicemail.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and do the job.",
+    "How many calls hit voicemail while you were on a job today?",
+    "Calls you missed this week went to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're in a tight Squirrel Hill basement wrestling with an old cast iron circulator pump. Phone rings. Straight to voicemail.",
+    "That homeowner needed heat back on before dinner. They didn't leave a message. They just called the next name on the search results.",
+    "If a job is worth real money and you miss a few of them a week, you're leaving cash right on the concrete.",
+    "Pipeline Reception answers every call your team can't get to, qualifies the lead, and books it straight into your schedule.",
+    "We can set you up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Squirrel Hill basements don't have good cell service anyway.\n\nHow many calls did you miss today while your hands were full?\n\nDrop a number below.",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#pittsburgh",
+    "#412"
+  ],
+  "format": "thread",
+  "local": true,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-03 08:30",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

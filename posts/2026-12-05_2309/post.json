@@ -1,0 +1,40 @@
+{
+  "topic": "Handling emergency calls during family dinner",
+  "hook_options": [
+    "You sit down for dinner with your family. The phone buzzes on the table.",
+    "If you don't answer at 7 PM, they just call the next plumber on the list.",
+    "We hear this from plumbers all the time: I can't even finish dinner without the phone ringing.",
+    "How many dinners did you step away from this week to answer the phone?",
+    "Every time you sit down to eat, the shop phone starts ringing."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You sit down for dinner with your family. The phone buzzes on the table.",
+    "You know the drill. If you let it roll to voicemail, they call the next plumbing shop on Google. You lose the job.",
+    "If you step away, dinner gets cold. Half the time it's someone price-shopping a drain clearing. The other half, it's a real burst pipe you want on the board.",
+    "You shouldn't have to choose between keeping the schedule full and eating dinner with your family.",
+    "We built Pipeline Reception to cover the calls your team can't get to. It answers 24/7, filters out tire-kickers, and books real jobs onto your schedule. We can get you set up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Stepping away from the dinner table to answer the shop line gets old fast.\n\nMost after-hours callers hang up the second voicemail kicks on and just dial down the list.\n\nDo you take evening calls yourself or let them roll to voicemail? \ud83d\udd27",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbinglife",
+    "#contractorlife",
+    "#plumbingcontractor",
+    "#homeservices"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-05 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

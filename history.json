@@ -1754,5 +1754,21 @@
     "posted_at": "2026-12-05T00:09:50.673935+00:00",
     "instagram": "18441818335178339",
     "facebook": "1455738530948421_122116402047536726"
+  },
+  {
+    "id": "2026-12-05_1704",
+    "kind": "ad",
+    "topic": "Handling bathroom faucet repair calls in South Side row houses",
+    "hook": "You're in a South Side basement. Phone rings.",
+    "format": "photo",
+    "photo": "pexels-bulat843-1243575272-32588548.jpg",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-05 12:00",
+    "posted_at": "2026-12-05T17:04:41.093922+00:00",
+    "instagram": "18108378686010363",
+    "facebook": "1455738530948421_122116798137536726"
   }
 ]

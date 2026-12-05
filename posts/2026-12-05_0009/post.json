@@ -1,0 +1,38 @@
+{
+  "topic": "Paying for plumbing leads that hit voicemail",
+  "hook_options": [
+    "Your phone rings with an ad lead. You're cutting pipe. Straight to voicemail.",
+    "The homeowner who clicks your ad will not leave a voicemail.",
+    "We hear from plumbers who pay for ads, then miss the calls while on a job.",
+    "How many paid ad calls went straight to your voicemail this week?",
+    "Every paid ad lead that hits your voicemail is money handed to the shop down the road."
+  ],
+  "hook_type": "truth",
+  "tweets": [
+    "The homeowner who clicks your ad will not leave a voicemail.",
+    "They have water pooling around their water heater. They click your number and call. You're under a vanity with two wrenches, so you let it ring.",
+    "They don't wait for your callback. They tap the next number down and book whoever picks up. You paid for that click, but the other shop got the job.",
+    "We built Pipeline Reception to catch the calls you and your crew can't get to. It answers right away, qualifies the caller, and books the job straight into your schedule. We can get you set up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Paying for calls you can't answer is the fastest way to burn your ad budget. \ud83d\udd27\n\nIf someone has water leaking through a ceiling, speed wins every time. A fifteen-minute callback is usually ten minutes too late.\n\nHow quickly does your shop get back to missed calls during a busy day?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#tradesbusiness",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-04 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

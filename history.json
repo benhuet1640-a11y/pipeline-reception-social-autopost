@@ -1770,5 +1770,21 @@
     "posted_at": "2026-12-05T17:04:41.093922+00:00",
     "instagram": "18108378686010363",
     "facebook": "1455738530948421_122116798137536726"
+  },
+  {
+    "id": "2026-12-05_2309",
+    "kind": "carousel",
+    "topic": "Handling emergency calls during family dinner",
+    "hook": "You sit down for dinner with your family. The phone buzzes on the table.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-05 18:00",
+    "posted_at": "2026-12-05T23:09:27.117317+00:00",
+    "instagram": "18116467898136163",
+    "facebook": "1455738530948421_122116858155536726"
   }
 ]

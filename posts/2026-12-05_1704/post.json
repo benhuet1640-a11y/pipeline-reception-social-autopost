@@ -1,0 +1,32 @@
+{
+  "topic": "Handling bathroom faucet repair calls in South Side row houses",
+  "hook_options": [
+    "You're in a South Side basement. Phone rings.",
+    "The plumber who answers gets the job.",
+    "We hear this a lot from plumbers: the phone never stops.",
+    "How many calls hit voicemail while you were under a sink today?",
+    "The calls you miss go straight to the guy down the street."
+  ],
+  "hook_type": "scene",
+  "headline": "You're in a South Side basement. Phone rings.",
+  "caption": "Third time this hour while you're trying to sweat copper in a tight spot. You let it ring.\n\nThat homeowner hangs up and calls the next plumber on Google. There goes the repair job.\n\nPipeline Reception covers the calls your team can't get to. It answers 24/7 and books jobs straight into your schedule. We can get you set up in a day.\n\nHow many calls went to voicemail while you were working today?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcompany",
+    "#plumbingservice",
+    "#smallbusinessowner",
+    "#pittsburgh",
+    "#412"
+  ],
+  "format": "photo",
+  "local": true,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "dark",
+  "photo": "pexels-bulat843-1243575272-32588548.jpg",
+  "slot": "2026-12-05 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

@@ -1738,5 +1738,21 @@
       "shares": 0,
       "checked_at": "2026-12-05T00:08:26.774418+00:00"
     }
+  },
+  {
+    "id": "2026-12-05_0009",
+    "kind": "carousel",
+    "topic": "Paying for plumbing leads that hit voicemail",
+    "hook": "The homeowner who clicks your ad will not leave a voicemail.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "truth",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-04 18:00",
+    "posted_at": "2026-12-05T00:09:50.673935+00:00",
+    "instagram": "18441818335178339",
+    "facebook": "1455738530948421_122116402047536726"
   }
 ]

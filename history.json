@@ -1807,5 +1807,21 @@
       "shares": 0,
       "checked_at": "2026-12-08T14:12:54.859771+00:00"
     }
+  },
+  {
+    "id": "2026-12-08_1415",
+    "kind": "carousel",
+    "topic": "Handling garbage disposal replacement inquiries during a busy kitchen service call",
+    "hook": "You're waist-deep in a kitchen cabinet. Phone rings.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-08 08:30",
+    "posted_at": "2026-12-08T14:15:57.177142+00:00",
+    "instagram": "18112208018218998",
+    "facebook": "1455738530948421_122117562279536726"
   }
 ]

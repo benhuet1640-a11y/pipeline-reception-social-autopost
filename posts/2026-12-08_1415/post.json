@@ -1,0 +1,40 @@
+{
+  "topic": "Handling garbage disposal replacement inquiries during a busy kitchen service call",
+  "hook_options": [
+    "You're waist-deep in a kitchen cabinet. Phone rings.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and do the job.",
+    "How many calls hit voicemail while you were on a job today?",
+    "Calls hit voicemail and go to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're waist-deep in a kitchen cabinet. Phone rings.",
+    "It's a disposal replacement lead. But you're elbow-deep under the sink and can't grab the phone.",
+    "They hang up on your voicemail and call the next plumber on the list.",
+    "Pipeline Reception fixes this. We answer the calls your team can't get to and book the job into your schedule. We can set you up in a day.",
+    "Book a demo at pipelinereception.com"
+  ],
+  "caption": "Kitchen cabinets are hard enough without missing incoming service calls.\n\nHow do you handle the phone when you're under a sink?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingcompany",
+    "#smallbusinessowner",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-08 08:30",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

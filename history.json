@@ -1823,5 +1823,21 @@
     "posted_at": "2026-12-08T14:15:57.177142+00:00",
     "instagram": "18112208018218998",
     "facebook": "1455738530948421_122117562279536726"
+  },
+  {
+    "id": "2026-12-09_0052",
+    "kind": "carousel",
+    "topic": "Managing overlapping inbound calls with a one-person office",
+    "hook": "Your office manager is on line one. Line two starts ringing. Nobody picks up.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-08 18:00",
+    "posted_at": "2026-12-09T00:53:10.374127+00:00",
+    "instagram": "17914915539306927",
+    "facebook": "1455738530948421_122117675511536726"
   }
 ]

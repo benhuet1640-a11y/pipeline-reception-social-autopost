@@ -1,0 +1,40 @@
+{
+  "topic": "Managing overlapping inbound calls with a one-person office",
+  "hook_options": [
+    "Your office manager is on line one. Line two starts ringing. Nobody picks up.",
+    "A homeowner hearing a busy signal or voicemail just calls the next plumber.",
+    "We hear this constantly: your office person cannot answer two calls at once.",
+    "What happens when two homeowners call your shop at the exact same minute?",
+    "2 calls come in at 9:05am. Only 1 gets booked."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "Your office manager is on line one. Line two starts ringing. Nobody picks up.",
+    "Your office person is helping a customer. They can't clone themselves. That second caller gets sent to voicemail, hangs up, and calls the next plumber on the list.",
+    "That missed call isn't just a lost lead. It's a water heater swap or a sewer clear you won't get back. You worked hard to make the phone ring, but nobody was free to grab it.",
+    "We built Pipeline Reception to catch that overflow. It doesn't replace your team. It backs them up. When your line is busy, our AI receptionist answers, qualifies the lead, and books the job straight into your schedule.",
+    "Your team stays focused, your vans stay booked, and no caller hits a dead end. We can get you set up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Most plumbing shops don't lose jobs to competitors. They lose them to voicemail.\n\nWhen your front desk is tied up with dispatch, that second caller won't wait around. An extra set of hands on the line keeps those jobs on your schedule.\n\nHow does your shop handle it when two calls hit the office at the exact same time?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#tradesbusiness",
+    "#homeservices"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-08 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

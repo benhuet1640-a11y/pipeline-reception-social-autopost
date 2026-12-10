@@ -1,0 +1,31 @@
+{
+  "topic": "Handling overflow valve inspection calls during a service route",
+  "hook_options": [
+    "You're testing an overflow valve. Phone rings. You miss the job.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: nobody leaves voicemails for leaks.",
+    "How many overflow valve calls hit voicemail while you were on a job today?",
+    "More calls hit voicemail while you're on a job than you think."
+  ],
+  "hook_type": "scene",
+  "tweet": "You're testing an overflow valve. Phone rings. You let it go, and they call the next plumber. Pipeline Reception answers the calls your team can't get to, qualifies the lead, and books it. We set you up in a day. Book a demo at pipelinereception.com",
+  "caption": "Most callers hang up when they hit voicemail.\nThey just dial the next guy on Google.\nWe answer every time so you keep the work.\n\nHow many missed calls do you think you had this week?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#plumbingcompany"
+  ],
+  "format": "tweet",
+  "local": false,
+  "kind": "ad",
+  "art_style": "tweet",
+  "theme": "light",
+  "slot": "2026-12-10 12:00",
+  "images": [
+    "slide_01.jpg"
+  ]
+}

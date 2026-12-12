@@ -1876,5 +1876,21 @@
       "shares": 0,
       "checked_at": "2026-12-12T17:58:54.527670+00:00"
     }
+  },
+  {
+    "id": "2026-12-12_1801",
+    "kind": "ad",
+    "topic": "Handling inbound calls during rough-in inspections",
+    "hook": "You can't take customer calls during a city inspection.",
+    "format": "photo",
+    "photo": "pexels-ar-abnoy-536397811-16509869.jpg",
+    "hook_type": "truth",
+    "art_style": "photo",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-12 12:00",
+    "posted_at": "2026-12-12T18:01:27.341038+00:00",
+    "instagram": "18239041345325363",
+    "facebook": "1455738530948421_122118616077536726"
   }
 ]

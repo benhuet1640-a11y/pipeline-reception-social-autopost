@@ -1,0 +1,31 @@
+{
+  "topic": "Handling inbound calls during rough-in inspections",
+  "hook_options": [
+    "You're walking the city inspector through a rough-in. Phone buzzes.",
+    "You can't take customer calls during a city inspection.",
+    "We hear from plumbers who lose jobs whenever an inspector walks in.",
+    "How many calls went to voicemail during your rough-in inspection today?",
+    "Jobs get lost the minute an inspector walks on site."
+  ],
+  "hook_type": "truth",
+  "headline": "You can't take customer calls during a city inspection.",
+  "caption": "When an inspector is checking your rough-in, your phone stays in your pocket.\n\nA caller with an emergency won't leave a voicemail. They just call the next plumber on the list, and you lose the job.\n\nPipeline Reception covers the calls you can't get to. It answers right away, qualifies the issue, and books the work into your schedule. We can set you up in a day.\n\nBook a demo at pipelinereception.com.",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#contractorlife",
+    "#tradesbusiness"
+  ],
+  "format": "photo",
+  "local": false,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "dark",
+  "photo": "pexels-ar-abnoy-536397811-16509869.jpg",
+  "slot": "2026-12-12 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

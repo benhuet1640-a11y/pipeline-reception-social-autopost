@@ -1899,5 +1899,21 @@
       "shares": 0,
       "checked_at": "2026-12-13T23:03:14.273943+00:00"
     }
+  },
+  {
+    "id": "2026-12-13_2304",
+    "kind": "carousel",
+    "topic": "Returning missed calls after an afternoon job in Lawrenceville",
+    "hook": "You pack up the van in Lawrenceville. Check your phone. Three missed calls.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-13 18:00",
+    "posted_at": "2026-12-13T23:04:26.113758+00:00",
+    "instagram": "18100194380658449",
+    "facebook": "1455738530948421_122118891105536726"
   }
 ]

@@ -1,0 +1,41 @@
+{
+  "topic": "Returning missed calls after an afternoon job in Lawrenceville",
+  "hook_options": [
+    "You pack up the van in Lawrenceville. Check your phone. Three missed calls.",
+    "A homeowner with water on the floor will never leave you a voicemail.",
+    "We hear this a lot: callbacks after 4pm are basically a waste of breath.",
+    "How many voicemails did you return today where they already hired someone?",
+    "Three missed calls this afternoon that already booked the plumber down the road."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You pack up the van in Lawrenceville. Check your phone. Three missed calls.",
+    "You dial the first one from the driver's seat. Ringing. A guy answers and says he already booked another plumber an hour ago.",
+    "Second caller doesn't even pick up. Third one goes straight to voicemail. That's three solid jobs gone while you were finishing one.",
+    "If even one of those was a water line repair, that's serious money walking out the door every single week.",
+    "We built Pipeline Reception to catch the calls you can't get to. It answers 24/7, qualifies the lead, and books the job right into your calendar while you stay on the tools. We can get you set up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Homeowners don't wait around for a callback.\nWhen water is pooling, they just dial down the list until somebody answers live.\nHow long does it usually take your shop to return a missed call?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#tradesbusiness",
+    "#contractorlife",
+    "#homeservices",
+    "#pittsburgh",
+    "#412"
+  ],
+  "format": "thread",
+  "local": true,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-13 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "Handling slab leak emergency calls while sweating copper lines",
+  "hook_options": [
+    "You're sweating copper in an attic. Phone vibrates in your pocket.",
+    "A homeowner with water on their floor never leaves a voicemail.",
+    "We keep hearing owners say callbacks lost them another big repipe job.",
+    "How many emergency calls did your voicemail lose while you were working today?",
+    "Missed another big emergency job because your hands were on a torch?"
+  ],
+  "hook_type": "truth",
+  "tweets": [
+    "A homeowner with water on their floor never leaves a voicemail.\n\nThey hang up and call the next plumber down the list.",
+    "If you're sweating copper or up in an attic, you can't grab the phone.\n\nYour office person might already be on the other line.\n\nBy the time you wipe your hands and call back 20 minutes later, someone else is already en route.",
+    "Say an emergency call is a major ticket for your shop. Losing just one a week bleeds serious revenue over a year.\n\nYou didn't lose the job on price or quality. You lost it on speed.",
+    "We built Pipeline Reception to back up your team.\n\nIt covers the calls your staff can't get to, captures the emergency, and books the job.\n\nWe can set you up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Most emergency callers hang up the second voicemail kicks in.\nWhen water is pooling on the floor, homeowners just want to know a truck is on the way.\nHow fast does your shop get back to missed calls when everyone is tied up on a job?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#contractorlife",
+    "#homeservices"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-17 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

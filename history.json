@@ -1922,5 +1922,21 @@
       "shares": 0,
       "checked_at": "2026-12-17T23:56:59.425099+00:00"
     }
+  },
+  {
+    "id": "2026-12-17_2357",
+    "kind": "carousel",
+    "topic": "Handling slab leak emergency calls while sweating copper lines",
+    "hook": "A homeowner with water on their floor never leaves a voicemail.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "truth",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-17 18:00",
+    "posted_at": "2026-12-17T23:57:55.684570+00:00",
+    "instagram": "18033309572864155",
+    "facebook": "1455738530948421_122119830387536726"
   }
 ]

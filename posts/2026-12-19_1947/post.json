@@ -1,0 +1,32 @@
+{
+  "topic": "Handling emergency intake calls during a drain clearing job in Dormont",
+  "hook_options": [
+    "You're snaking a main line in Dormont. Your phone rings.",
+    "Callers don't leave voicemails. They call the next shop.",
+    "We hear it every week: callbacks lose to faster plumbers.",
+    "How many plumbing leads went to voicemail this week?",
+    "Every missed emergency call goes straight to the next shop."
+  ],
+  "hook_type": "truth",
+  "headline": "Callers don't leave voicemails. They call the next shop.",
+  "caption": "A homeowner with water pouring through the ceiling isn't leaving a voicemail.\n\nWhen your crew is tied up on a job in Dormont, that call goes straight to the next shop. Pipeline Reception covers the calls your team can't get to, grabs the details, and books the job. We can set you up in a day.\n\nBook a demo at pipelinereception.com.",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#homeservices",
+    "#tradesbusiness",
+    "#pittsburghbusiness",
+    "#412"
+  ],
+  "format": "photo",
+  "local": true,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "light",
+  "photo": "fran1-plumber-228010_1920.jpg",
+  "slot": "2026-12-19 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

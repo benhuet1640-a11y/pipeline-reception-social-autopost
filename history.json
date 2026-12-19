@@ -1945,5 +1945,21 @@
       "shares": 0,
       "checked_at": "2026-12-19T00:23:11.905350+00:00"
     }
+  },
+  {
+    "id": "2026-12-19_0024",
+    "kind": "carousel",
+    "topic": "Handling calls while working in a tight crawlspace",
+    "hook": "You're belly-down in a wet crawlspace. The phone vibrates against your ribs. You can't reach it.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-18 18:00",
+    "posted_at": "2026-12-19T00:24:24.654355+00:00",
+    "instagram": "18115498637247634",
+    "facebook": "1455738530948421_122120060517536726"
   }
 ]

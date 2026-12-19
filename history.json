@@ -1977,5 +1977,21 @@
     "posted_at": "2026-12-19T15:54:28.575860+00:00",
     "instagram": "18153741613563707",
     "facebook": "1455738530948421_122120215371536726"
+  },
+  {
+    "id": "2026-12-19_1947",
+    "kind": "ad",
+    "topic": "Handling emergency intake calls during a drain clearing job in Dormont",
+    "hook": "Callers don't leave voicemails. They call the next shop.",
+    "format": "photo",
+    "photo": "fran1-plumber-228010_1920.jpg",
+    "hook_type": "truth",
+    "art_style": "photo",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-19 12:00",
+    "posted_at": "2026-12-19T19:47:28.467683+00:00",
+    "instagram": "17922085215264057",
+    "facebook": "1455738530948421_122120257269536726"
   }
 ]

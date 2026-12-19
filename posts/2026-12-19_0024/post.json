@@ -1,0 +1,40 @@
+{
+  "topic": "Handling calls while working in a tight crawlspace",
+  "hook_options": [
+    "You're belly-down in a wet crawlspace. The phone vibrates against your ribs.",
+    "A homeowner with water spraying won't wait for your crawlspace callback.",
+    "We keep hearing from plumbers: 'I can't crawl out to answer a two-minute call.'",
+    "How many emergency calls did you miss while trapped in a crawlspace?",
+    "A few missed calls in a crawlspace can cost you more than the job you're on."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're belly-down in a wet crawlspace. The phone vibrates against your ribs. You can't reach it.",
+    "By the time you slide out, pull off your gloves, and check the screen, they're gone. No voicemail. Just a missed call from a local number.",
+    "That was a homeowner with water gushing under their kitchen sink. They didn't leave a message. They called the next plumber on the list.",
+    "If you miss two of those calls a week while on a job, that's thousands of dollars walking straight to the shop across town.",
+    "We built Pipeline Reception to cover the calls you and your team can't get to. It answers right away, qualifies the issue, and books the job into your schedule. We can get you set up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Crawling out from under a house just to check a missed call is the worst.\n\nHomeowners with an active leak don't wait around. They need help right now, not a callback in two hours.\n\nHow many times a week does your phone buzz while you're stuck under a floor?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#homeservices",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-18 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

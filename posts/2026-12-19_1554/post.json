@@ -1,0 +1,40 @@
+{
+  "topic": "Handling service calls while replacing a well pressure switch",
+  "hook_options": [
+    "Both hands are on the pipe wrench. Your pocket starts buzzing again.",
+    "A homeowner with water on the floor will never wait for your callback.",
+    "We keep hearing the same complaint: you can't plumb pipe and answer calls.",
+    "How many jobs went to the next guy while your phone buzzed in your pocket?",
+    "Missing two calls a day could mean hundreds handed right to the guy down the street."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "Both hands are on the pipe wrench. Your pocket starts buzzing again.",
+    "You're halfway through wiring a well pressure switch. You can't drop the tools to answer the phone.",
+    "By the time you wipe your hands and call back, they've already hired someone else. People with water problems don't wait on voicemail.",
+    "We hear this all the time. Say an average ticket is $400. Missing two calls a day adds up fast.",
+    "We built Pipeline Reception to cover the calls you and your crew can't get to. It answers 24/7, qualifies the caller, and books the job right into your schedule. We can set you up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Most homeowners hang up the second they hear your voicemail tone.\n\nThey have water backing up and they just move to the next number on Google.\n\nHow many callbacks actually turned into booked jobs for you this week? \ud83d\udd27",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#smallbusinessowner",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-19 08:30",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

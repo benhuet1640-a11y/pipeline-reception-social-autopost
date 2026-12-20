@@ -1,0 +1,31 @@
+{
+  "topic": "Handling drain clearing calls while on a ladder",
+  "hook_options": [
+    "You're up a ladder clearing a main stack. Phone rings.",
+    "The plumber who answers first gets the mainline job.",
+    "We hear the same thing from plumbers all day: missed calls.",
+    "How many jobs hit voicemail while you were on a ladder today?",
+    "The calls you miss while clearing a drain go to the next guy."
+  ],
+  "hook_type": "scene",
+  "tweet": "You're up a ladder clearing a main stack. Phone rings. You let it go, and they call the next guy. Pipeline Reception covers the calls you can't get to and books the job. We can set you up in a day. Book a demo at pipelinereception.com",
+  "caption": "Being halfway up a ladder is no place to take a service call.\n\nMost callers won't wait for a callback when water is backing up. They just call the next plumber on the list.\n\nPipeline Reception covers the calls your team can't get to so you don't lose the job.",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#contractorlife"
+  ],
+  "format": "tweet",
+  "local": false,
+  "kind": "ad",
+  "art_style": "tweet",
+  "theme": "light",
+  "slot": "2026-12-20 12:00",
+  "images": [
+    "slide_01.jpg"
+  ]
+}

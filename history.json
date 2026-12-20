@@ -2000,5 +2000,21 @@
     "posted_at": "2026-12-19T19:47:28.467683+00:00",
     "instagram": "17922085215264057",
     "facebook": "1455738530948421_122120257269536726"
+  },
+  {
+    "id": "2026-12-20_0132",
+    "kind": "carousel",
+    "topic": "Handling filtration system installation calls during a busy service route",
+    "hook": "You're hauling a heavy filtration tank through a tight doorway. Phone rings in your pocket. You can't drop the tank.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-19 18:00",
+    "posted_at": "2026-12-20T01:32:56.388443+00:00",
+    "instagram": "18133418188892901",
+    "facebook": "1455738530948421_122120290683536726"
   }
 ]

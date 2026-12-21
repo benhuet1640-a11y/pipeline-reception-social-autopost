@@ -2046,5 +2046,21 @@
     "posted_at": "2026-12-20T17:51:49.648780+00:00",
     "instagram": "18116993711627226",
     "facebook": "1455738530948421_122120460597536726"
+  },
+  {
+    "id": "2026-12-21_0041",
+    "kind": "carousel",
+    "topic": "Handling new customer calls while diagnosing a tankless unit",
+    "hook": "You're troubleshooting a tankless code. The phone rings. You let it go.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-20 18:00",
+    "posted_at": "2026-12-21T00:41:59.619146+00:00",
+    "instagram": "18113613605250808",
+    "facebook": "1455738530948421_122120513913536726"
   }
 ]

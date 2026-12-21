@@ -1,0 +1,38 @@
+{
+  "topic": "Handling new customer calls while diagnosing a tankless unit",
+  "hook_options": [
+    "You're troubleshooting a tankless code. The phone rings. You let it go.",
+    "The plumber who answers first gets the job, even with higher rates.",
+    "We hear this a lot: 'I can't diagnose a unit and answer the phone.'",
+    "How many calls went to voicemail while your hands were full today?",
+    "The calls you miss on the job go straight to the shop down the road."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're troubleshooting a tankless code. The phone rings. You let it go.",
+    "You can't stop what you're doing to talk. You tell yourself you'll call back in twenty minutes. By the time you wipe your hands and pull out your phone, they've already booked the guy down the road.",
+    "Say an average emergency job is $500. Miss two a week while your hands are full, and that's $4,000 lost every month. Most plumbers don't lose jobs to price. They lose them to voicemail.",
+    "We built Pipeline Reception to cover the calls you and your team can't get to. It answers 24/7, qualifies the caller, and books the job right into your schedule while you stay on the tools. We can set you up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Every time you let a call ring out, you hand that job to another shop.\n\nHomeowners with an active leak won't wait an hour for a callback. They just tap the next number on Google.\n\nHow many calls did you miss this week while your hands were full?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#smallbusinessowner",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-20 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

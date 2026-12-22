@@ -2083,5 +2083,21 @@
       "shares": 0,
       "checked_at": "2026-12-22T17:56:42.626645+00:00"
     }
+  },
+  {
+    "id": "2026-12-22_1803",
+    "kind": "ad",
+    "topic": "Handling faucet cartridge replacement inquiries on a busy route",
+    "hook": "You're holding a dripping cartridge. Phone rings. You let it drop.",
+    "format": "photo",
+    "photo": "pexels-6419128.jpg",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-22 12:00",
+    "posted_at": "2026-12-22T18:03:41.013835+00:00",
+    "instagram": "18110626709198958",
+    "facebook": "1455738530948421_122120903805536726"
   }
 ]

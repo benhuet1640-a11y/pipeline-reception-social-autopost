@@ -1,0 +1,32 @@
+{
+  "topic": "Handling faucet cartridge replacement inquiries on a busy route",
+  "hook_options": [
+    "You're holding a dripping cartridge. Phone rings. You let it drop.",
+    "The plumber who picks up gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't stop to answer the phone.",
+    "How many faucet jobs went to voicemail today?",
+    "Three calls missed today because you were elbows deep in a vanity."
+  ],
+  "hook_type": "scene",
+  "headline": "You're holding a dripping cartridge. Phone rings. You let it drop.",
+  "caption": "Third time today the office line went straight to voicemail while you were under a vanity.\nEvery missed call is a kitchen or bath job handing itself to the next guy on Google.\nPipeline Reception answers every ring to cover the calls your team can't get to and books it right into your schedule.\nWe can set you up in a day.\n\nBook a demo at pipelinereception.com",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#plumbingcompany"
+  ],
+  "format": "photo",
+  "local": false,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "light",
+  "photo": "pexels-6419128.jpg",
+  "slot": "2026-12-22 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

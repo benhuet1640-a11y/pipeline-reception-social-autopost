@@ -1,0 +1,31 @@
+{
+  "topic": "Handling smart thermostat installation calls during a service route",
+  "hook_options": [
+    "You're wiring a smart thermostat. Phone rings. You miss the new customer.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and wire a stat.",
+    "How many calls hit voicemail while you were on a service call today?",
+    "Every call you miss goes straight to the guy down the street."
+  ],
+  "hook_type": "scene",
+  "tweet": "You're wiring a smart thermostat. Phone rings. You miss it, and they call the next shop. Pipeline Reception answers your calls so you don't lose the job. We can set you up in a day. Book a demo at pipelinereception.com",
+  "caption": "Missing the phone on a job costs you real money. We answer every call so you don't lose leads to voicemail. How do you usually handle missed calls while you're under a sink?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcompany",
+    "#contractorlife",
+    "#tradesbusiness"
+  ],
+  "format": "tweet",
+  "local": false,
+  "kind": "ad",
+  "art_style": "tweet",
+  "theme": "dark",
+  "slot": "2026-12-23 12:00",
+  "images": [
+    "slide_01.jpg"
+  ]
+}

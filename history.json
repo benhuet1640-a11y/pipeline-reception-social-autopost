@@ -2129,5 +2129,21 @@
       "shares": 0,
       "checked_at": "2026-12-25T01:55:36.252148+00:00"
     }
+  },
+  {
+    "id": "2026-12-25_0158",
+    "kind": "carousel",
+    "topic": "Missing paid lead calls while driving between jobs",
+    "hook": "Your ad brings in a water heater lead. You're driving. It hits voicemail.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-24 18:00",
+    "posted_at": "2026-12-25T01:58:57.152659+00:00",
+    "instagram": "18119141009598349",
+    "facebook": "1455738530948421_122121378669536726"
   }
 ]

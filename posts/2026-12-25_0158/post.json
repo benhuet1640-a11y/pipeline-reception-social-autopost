@@ -1,0 +1,40 @@
+{
+  "topic": "Missing paid lead calls while driving between jobs",
+  "hook_options": [
+    "Your ad brings in a water heater lead. You're driving. It hits voicemail.",
+    "Buying leads doesn't work if nobody picks up by ring three.",
+    "We hear it weekly: I spend on ads, but callers hang up on voicemail.",
+    "How much did you spend on ads today to send leads to voicemail?",
+    "Four paid lead calls hit voicemail today while you were driving between jobs."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "Your ad brings in a water heater lead. You're driving. It hits voicemail.",
+    "They don't leave a message. They tap the next plumbing ad on Google. When you pull over ten minutes later to call back, they already booked someone else.",
+    "You paid for that click. You paid for that call. The job went to the shop that picked up first.",
+    "I talk to owners who think their ads stopped working. Usually, the ads work fine. The phone just rings when everyone is behind the wheel or stuck on a job.",
+    "Pipeline Reception covers the calls your team can't get to, answering 24/7 and booking the job. We can set you up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Most homeowners will not leave a voicemail on an urgent repair.\n\nIf you pay for Google leads, missing a call means you paid for the next shop's new customer.\n\nPipeline Reception grabs those calls the second your phone rings so you never waste lead spend.\n\nHow fast does your shop usually get back to missed calls during the day?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#plumbingservice",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-24 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "topic": "Handling backflow preventer test calls during a commercial service route",
+  "hook_options": [
+    "You're testing a backflow assembly. Phone rings. You wipe your hands, but it's too late.",
+    "The plumber who answers gets the commercial contract. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone on a test run.",
+    "How many commercial accounts went to voicemail while you were on site today?",
+    "Four backflow test calls you missed this week that went to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're testing a backflow assembly. Phone rings. You wipe your hands, but it's too late.",
+    "Property manager needed an annual test done this week. They hang up on voicemail and call the next number on Google.",
+    "That commercial account just signed with your competitor for the whole year.",
+    "Pipeline Reception answers your calls when you're busy, takes the details, and texts you right away. We can set you up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Commercial property managers don't leave voicemails.\nThey just move on to the next number.\nHow do you handle calls when you're elbows deep in a test?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#contractorlife",
+    "#tradesbusiness"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-25 08:30",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

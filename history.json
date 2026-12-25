@@ -2145,5 +2145,21 @@
     "posted_at": "2026-12-25T01:58:57.152659+00:00",
     "instagram": "18119141009598349",
     "facebook": "1455738530948421_122121378669536726"
+  },
+  {
+    "id": "2026-12-25_1631",
+    "kind": "carousel",
+    "topic": "Handling backflow preventer test calls during a commercial service route",
+    "hook": "You're testing a backflow assembly. Phone rings. You wipe your hands, but it's too late.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-25 08:30",
+    "posted_at": "2026-12-25T16:31:27.551334+00:00",
+    "instagram": "18066622205800108",
+    "facebook": "1455738530948421_122121510879536726"
   }
 ]

@@ -2161,5 +2161,21 @@
     "posted_at": "2026-12-25T16:31:27.551334+00:00",
     "instagram": "18066622205800108",
     "facebook": "1455738530948421_122121510879536726"
+  },
+  {
+    "id": "2026-12-26_0142",
+    "kind": "carousel",
+    "topic": "Handling water main break calls while running an excavator",
+    "hook": "You're in the trench fixing a main break. Phone rings in the cab.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-25 18:00",
+    "posted_at": "2026-12-26T01:42:40.930418+00:00",
+    "instagram": "18127133075586891",
+    "facebook": "1455738530948421_122121573243536726"
   }
 ]

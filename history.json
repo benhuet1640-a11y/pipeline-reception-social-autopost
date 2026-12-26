@@ -2184,5 +2184,21 @@
     "posted_at": "2026-12-26T01:42:40.930418+00:00",
     "instagram": "18127133075586891",
     "facebook": "1455738530948421_122121573243536726"
+  },
+  {
+    "id": "2026-12-26_1454",
+    "kind": "carousel",
+    "topic": "Handling pipe freeze calls when busy",
+    "hook": "You're cutting frozen copper in a cramped crawlspace. The phone buzzes in your pocket. You can't drop the torch.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-26 08:30",
+    "posted_at": "2026-12-26T14:55:06.309956+00:00",
+    "instagram": "17893525995622567",
+    "facebook": "1455738530948421_122121698775536726"
   }
 ]

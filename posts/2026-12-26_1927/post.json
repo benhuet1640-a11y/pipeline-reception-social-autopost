@@ -1,0 +1,32 @@
+{
+  "topic": "Handling mainline cleanout calls during a service route",
+  "hook_options": [
+    "You're unspooling the snake in a muddy basement. Phone rings.",
+    "The plumber who answers the phone gets the booked job.",
+    "We hear it every day: I cannot answer while clearing a line.",
+    "How many emergency main cleanout calls hit voicemail today?",
+    "3 emergency cleanout calls went straight to voicemail this morning."
+  ],
+  "hook_type": "scene",
+  "headline": "You're unspooling the snake. Phone rings.",
+  "caption": "Third time today your office line went to voicemail while you're down in a damp basement.\n\nThat homeowner with the backed-up main line isn't waiting for a callback. They're dialing the next shop on the list.\n\nPipeline Reception answers the calls your team can't get to, qualifies the lead, and books the job right into your schedule. We can set you up in a day.\n\nBook a demo at pipelinereception.com",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#contractorlife"
+  ],
+  "format": "photo",
+  "local": false,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "light",
+  "photo": "timur-shakerzianov-c314Gh8dXAo-unsplash.jpg",
+  "slot": "2026-12-26 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

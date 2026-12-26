@@ -1,0 +1,39 @@
+{
+  "topic": "Handling pipe freeze calls when busy",
+  "hook_options": [
+    "You're cutting frozen copper. The phone buzzes. You keep cutting.",
+    "The plumber who answers the phone first gets the whole street.",
+    "We hear the same thing from plumbers all the time: I missed calls while I was under a house.",
+    "How many emergency calls went straight to voicemail today?",
+    "Calls you missed while your hands were full"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're cutting frozen copper in a cramped crawlspace. The phone buzzes in your pocket. You can't drop the torch.",
+    "That homeowner has a burst pipe and water pouring into the drywall. They aren't waiting for a callback.",
+    "They hang up, dial the next plumber on the list, and that job is gone for good.",
+    "Pipeline Reception answers every call, books jobs straight into your schedule, and covers the calls your team can't reach. We can set you up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Pipes freezing brings in urgent work.\nIf you miss the ring, the guy down the street gets it.\nHow many calls did you miss today while you were under a house?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingcompany",
+    "#smallbusinessowner",
+    "#contractorlife",
+    "#tradesbusiness"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-26 08:30",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

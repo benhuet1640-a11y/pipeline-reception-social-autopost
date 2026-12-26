@@ -1,0 +1,38 @@
+{
+  "topic": "Handling water main break calls while running an excavator",
+  "hook_options": [
+    "You're in the trench fixing a main break. Phone rings in the cab.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone while I'm on an excavation.",
+    "How many emergency calls hit voicemail while you're running heavy equipment?",
+    "Four calls you missed this week while you were stuck in a deep trench"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're in the trench fixing a main break. Phone rings in the cab.",
+    "You can't jump out of the excavator with mud on your boots to answer a residential line.",
+    "By the time you clean up and call back two hours later, they've already hired the next guy on the list.",
+    "Pipeline Reception catches those calls, qualifies the emergency, and books the job while you work. We can set you up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Mud on your boots and a phone ringing in the truck.\nHow many emergency jobs did you miss this week because you were underground?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#contractorlife",
+    "#smallbusinessowner"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-25 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

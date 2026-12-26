@@ -2207,5 +2207,21 @@
     "posted_at": "2026-12-26T14:55:06.309956+00:00",
     "instagram": "17893525995622567",
     "facebook": "1455738530948421_122121698775536726"
+  },
+  {
+    "id": "2026-12-26_1927",
+    "kind": "ad",
+    "topic": "Handling mainline cleanout calls during a service route",
+    "hook": "You're unspooling the snake. Phone rings.",
+    "format": "photo",
+    "photo": "timur-shakerzianov-c314Gh8dXAo-unsplash.jpg",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-26 12:00",
+    "posted_at": "2026-12-26T19:28:09.616483+00:00",
+    "instagram": "17891237037505531",
+    "facebook": "1455738530948421_122121743883536726"
   }
 ]

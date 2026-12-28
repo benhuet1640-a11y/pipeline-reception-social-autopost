@@ -2260,5 +2260,21 @@
     "posted_at": "2026-12-28T00:56:46.887530+00:00",
     "instagram": "17925614481239867",
     "facebook": "1455738530948421_122122290771536726"
+  },
+  {
+    "id": "2026-12-28_1858",
+    "kind": "ad",
+    "topic": "Handling mainline clog calls during a hydro jetting job",
+    "hook": "You're running the jetter. Phone rings. Too loud to hear.",
+    "format": "photo",
+    "photo": "u_5w684v1p3n-tool-10213827_1920.png",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-28 12:00",
+    "posted_at": "2026-12-28T18:58:24.425705+00:00",
+    "instagram": "18233951455326715",
+    "facebook": "1455738530948421_122122443129536726"
   }
 ]

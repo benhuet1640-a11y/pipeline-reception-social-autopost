@@ -2244,5 +2244,21 @@
       "shares": 0,
       "checked_at": "2026-12-28T00:54:21.843557+00:00"
     }
+  },
+  {
+    "id": "2026-12-28_0056",
+    "kind": "carousel",
+    "topic": "Handling leak detection calls during a busy diagnostic",
+    "hook": "You're tracking down a hidden leak. Phone rings. You let it go.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": false,
+    "slot": "2026-12-27 18:00",
+    "posted_at": "2026-12-28T00:56:46.887530+00:00",
+    "instagram": "17925614481239867",
+    "facebook": "1455738530948421_122122290771536726"
   }
 ]

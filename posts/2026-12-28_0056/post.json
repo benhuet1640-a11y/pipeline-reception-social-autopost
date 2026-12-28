@@ -1,0 +1,40 @@
+{
+  "topic": "Handling leak detection calls during a busy diagnostic",
+  "hook_options": [
+    "You're tracking down a hidden leak. Phone rings. You let it go.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear this all the time: you can't answer the phone and track a leak.",
+    "How many jobs hit voicemail while you were chasing a leak today?",
+    "Every call you miss on a job goes straight to the shop down the street."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're tracking down a hidden leak. Phone rings. You let it go.",
+    "You're holding the listening disc against drywall trying to hear a faint hiss. You can't focus with the phone buzzing in your pocket.",
+    "By the time you wipe your hands and call back, they already booked the next shop on Google.",
+    "We built Pipeline Reception to catch the calls you can't get to, qualify the customer, and book the job straight into your schedule.",
+    "We can set you up in a day. Book a demo at pipelinereception.com."
+  ],
+  "caption": "Tracking a hidden leak means ignoring the phone. How many jobs did you miss today just because your hands were full?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingcompany",
+    "#contractorlife",
+    "#tradesbusiness"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-27 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

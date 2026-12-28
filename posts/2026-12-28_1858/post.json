@@ -1,0 +1,32 @@
+{
+  "topic": "Handling mainline clog calls during a hydro jetting job",
+  "hook_options": [
+    "You're running the jetter. Phone rings. Too loud to hear.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear this all the time: nobody can answer the phone while running a jetter.",
+    "How many calls hit voicemail while you were running the jetter today?",
+    "Every time you fire up the jetter, you're missing calls."
+  ],
+  "hook_type": "scene",
+  "headline": "You're running the jetter. Phone rings. Too loud to hear.",
+  "caption": "The jetter is screaming and your phone is buzzing in your pocket.\n\nCallers with a backed-up mainline don't leave voicemails. They just hang up and call the next plumber on Google.\n\nPipeline Reception covers the calls your team can't get to. It answers 24/7, qualifies the job, and books it straight into your schedule. We can set you up in a day.\n\nBook a demo at pipelinereception.com",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#tradesbusiness",
+    "#smallbusinessowner"
+  ],
+  "format": "photo",
+  "local": false,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "dark",
+  "photo": "u_5w684v1p3n-tool-10213827_1920.png",
+  "slot": "2026-12-28 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

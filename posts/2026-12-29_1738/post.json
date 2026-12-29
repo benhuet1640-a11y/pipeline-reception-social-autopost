@@ -1,0 +1,32 @@
+{
+  "topic": "Handling tub and shower valve replacement calls in Highland Park homes",
+  "hook_options": [
+    "You're soldering a shower valve. Phone rings.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I can't answer the phone and do the job.",
+    "How many calls hit voicemail while you were on a job today?",
+    "Four calls you missed this week that went to the guy down the street"
+  ],
+  "hook_type": "scene",
+  "headline": "You're soldering a shower valve. Phone rings.",
+  "caption": "You're deep in a Highland Park bathroom remodel, torch in hand, and the office line starts buzzing. If you let it roll to voicemail, that homeowner is just dialing the next shop on Google. Pipeline Reception answers the calls your team can't get to, qualifies the lead, and books the work straight into your schedule. We can set you up in a day. Book a demo at pipelinereception.com.",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingcompany",
+    "#contractorlife",
+    "#pittsburgh",
+    "#412"
+  ],
+  "format": "photo",
+  "local": true,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "light",
+  "photo": "olek-buzunov-gd8HUp22NgM-unsplash.jpg",
+  "slot": "2026-12-29 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

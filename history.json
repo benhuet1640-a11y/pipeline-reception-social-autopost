@@ -2283,5 +2283,21 @@
     "posted_at": "2026-12-28T18:58:24.425705+00:00",
     "instagram": "18233951455326715",
     "facebook": "1455738530948421_122122443129536726"
+  },
+  {
+    "id": "2026-12-29_1738",
+    "kind": "ad",
+    "topic": "Handling tub and shower valve replacement calls in Highland Park homes",
+    "hook": "You're soldering a shower valve. Phone rings.",
+    "format": "photo",
+    "photo": "olek-buzunov-gd8HUp22NgM-unsplash.jpg",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-29 12:00",
+    "posted_at": "2026-12-29T17:38:45.523348+00:00",
+    "instagram": "18121412156133583",
+    "facebook": "1455738530948421_122122645335536726"
   }
 ]

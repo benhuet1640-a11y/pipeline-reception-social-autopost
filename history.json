@@ -2313,5 +2313,21 @@
       "shares": 0,
       "checked_at": "2026-12-30T18:31:45.956697+00:00"
     }
+  },
+  {
+    "id": "2026-12-30_1833",
+    "kind": "ad",
+    "topic": "Handling garbage disposal replacement inquiries in Shadyside kitchens",
+    "hook": "You're under a Shadyside sink. Phone rings.",
+    "format": "photo",
+    "photo": "pexels-introspectivedsgn-16341408.jpg",
+    "hook_type": "scene",
+    "art_style": "photo",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-30 12:00",
+    "posted_at": "2026-12-30T18:33:31.267747+00:00",
+    "instagram": "17961014607341106",
+    "facebook": "1455738530948421_122122867497536726"
   }
 ]

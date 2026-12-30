@@ -1,0 +1,39 @@
+{
+  "topic": "Handling gas line repair calls on a busy service route",
+  "hook_options": [
+    "You're threading black iron in a dark basement. Phone buzzes. You let it go.",
+    "A homeowner with gas shut off calls the first plumber who answers.",
+    "We hear it every week: 'I was running pipe, couldn't grab the phone.'",
+    "How many emergency calls hit voicemail while you had a wrench in hand today?",
+    "Emergency calls missed because your hands were coated in pipe dope."
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're threading black iron in a dark basement. Phone buzzes. You let it go.",
+    "Your hands are covered in pipe dope. By the time you clean up and check the voicemail, it's twenty minutes later.",
+    "That caller had their gas shut off. They didn't wait around. They just dialed the next plumber on the list.",
+    "Say that was a solid repair ticket. That missed call cost you real revenue. You worked hard all day just to watch a good job walk away.",
+    "We built Pipeline Reception to catch the calls you can't get to. It answers 24/7, qualifies the caller, and books them on your schedule. We can get you set up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Voicemail doesn't cut it when a homeowner has their gas tagged out.\nThey dial down the list until someone answers and puts them on the books.\nHow fast do you usually get back to missed calls when you're tied up on a rough-in?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#tradesbusiness",
+    "#homeservices"
+  ],
+  "format": "thread",
+  "local": true,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "light",
+  "slot": "2026-12-30 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

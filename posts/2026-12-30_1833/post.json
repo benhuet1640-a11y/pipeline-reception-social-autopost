@@ -1,0 +1,32 @@
+{
+  "topic": "Handling garbage disposal replacement inquiries in Shadyside kitchens",
+  "hook_options": [
+    "You're under a Shadyside sink. Phone rings. You let it go.",
+    "The plumber who answers gets the job. Not always the best one.",
+    "We hear it all the time: you can't run a snake and answer the phone.",
+    "How many calls hit voicemail while you were on a job today?",
+    "The calls you missed this week went straight to the guy down the street."
+  ],
+  "hook_type": "scene",
+  "headline": "You're under a Shadyside sink. Phone rings.",
+  "caption": "The homeowner hangs up before your voicemail finishes and calls the next number on Google.\nThat's how you lose a disposal replacement to the shop down the road.\nPipeline Reception covers the calls your team can't get to, qualifies the customer, and books the job on your schedule.\nWe can set you up in a day.\nBook a demo at pipelinereception.com",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbers",
+    "#plumbinglife",
+    "#plumbingcontractor",
+    "#pittsburgh",
+    "#pittsburghpa"
+  ],
+  "format": "photo",
+  "local": true,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "light",
+  "photo": "pexels-introspectivedsgn-16341408.jpg",
+  "slot": "2026-12-30 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}

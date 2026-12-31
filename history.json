@@ -2345,5 +2345,21 @@
     "posted_at": "2026-12-30T23:59:37.624519+00:00",
     "instagram": "17921901537591931",
     "facebook": "1455738530948421_122122903173536726"
+  },
+  {
+    "id": "2026-12-31_1421",
+    "kind": "carousel",
+    "topic": "Handling sewer camera inspection inquiries in Lawrenceville basements",
+    "hook": "You're running a camera down a stack in a basement. Phone rings.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-31 08:30",
+    "posted_at": "2026-12-31T14:21:38.237145+00:00",
+    "instagram": "18121112273336376",
+    "facebook": "1455738530948421_122123022849536726"
   }
 ]

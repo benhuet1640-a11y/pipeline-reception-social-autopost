@@ -1,0 +1,41 @@
+{
+  "topic": "Handling sewer camera inspection inquiries in Lawrenceville basements",
+  "hook_options": [
+    "You're running a camera down a stack in Lawrenceville. Phone rings.",
+    "The plumber who answers gets the job. Not the best one.",
+    "We hear the same thing from plumbers all the time: I miss calls in basements.",
+    "How many jobs did you miss today while scoping a line?",
+    "Four calls you missed this week while down in a basement"
+  ],
+  "hook_type": "scene",
+  "tweets": [
+    "You're running a camera down a stack in a basement. Phone rings.",
+    "You've got the monitor in one hand and the push rod in the other. You can't reach it.",
+    "By the time you pack up and call them back twenty minutes later, they already hired the next guy on Google.",
+    "That was a full mainline replacement lead gone just because you were doing your job.",
+    "Pipeline Reception covers the calls your team can't get to, qualifies the lead, and books the job straight into your schedule. We can set you up in a day. Book a demo at pipelinereception.com"
+  ],
+  "caption": "Basement stacks don't pause for the phone.\nHow many leads slip away while you're scoping a line?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#contractorlife",
+    "#pittsburgh",
+    "#412"
+  ],
+  "format": "thread",
+  "local": true,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-31 08:30",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg"
+  ]
+}

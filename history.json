@@ -2329,5 +2329,21 @@
     "posted_at": "2026-12-30T18:33:31.267747+00:00",
     "instagram": "17961014607341106",
     "facebook": "1455738530948421_122122867497536726"
+  },
+  {
+    "id": "2026-12-30_2359",
+    "kind": "carousel",
+    "topic": "Handling gas line repair calls on a busy service route",
+    "hook": "You're threading black iron in a dark basement. Phone buzzes. You let it go.",
+    "format": "thread",
+    "photo": null,
+    "hook_type": "scene",
+    "art_style": "thread",
+    "person": null,
+    "local": true,
+    "slot": "2026-12-30 18:00",
+    "posted_at": "2026-12-30T23:59:37.624519+00:00",
+    "instagram": "17921901537591931",
+    "facebook": "1455738530948421_122122903173536726"
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "topic": "Handling emergency calls while resetting a toilet",
+  "hook_options": [
+    "Both hands on a wax ring. Your phone buzzes in your pocket.",
+    "Homeowners with water on the floor never wait for a callback.",
+    "We hear this a lot: if you don't pick up, they just call the next plumber.",
+    "How many service calls hit your voicemail while your hands were dirty today?",
+    "Two missed emergency calls can cost you an entire day of work."
+  ],
+  "hook_type": "truth",
+  "tweets": [
+    "Homeowners with water on the floor never wait for a callback.\n\nThey hang up on voicemail and dial the next number on Google.",
+    "You're in the middle of pulling an old toilet or rebuilding a flange. You hear your phone ringing from the van or your pocket.\n\nYou can't answer it right then. Nobody on your crew can either.",
+    "By the time you wash up and check your voicemail, they've already booked another shop.\n\nMissing two of those calls a week is a brutal hit to your bottom line.",
+    "We built Pipeline Reception to catch those calls.\n\nIt answers immediately, qualifies the job, and puts it on your schedule. It covers the calls your team can't get to. We can set you up in a day.\n\nBook a demo at pipelinereception.com"
+  ],
+  "caption": "Most emergency plumbing calls go to whoever picks up first.\n\nIf a customer has water pooling in their hallway, they aren't listening to your voicemail greeting.\n\nHow fast does your team usually get back to missed calls when you're stacked up on jobs?",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbingservice",
+    "#homeservices",
+    "#contractorlife"
+  ],
+  "format": "thread",
+  "local": false,
+  "kind": "carousel",
+  "art_style": "thread",
+  "theme": "dark",
+  "slot": "2026-12-31 18:00",
+  "images": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "topic": "Handling emergency leak calls after the shop closes",
+  "hook_options": [
+    "It's 9 PM. A basement is flooding. They call your shop.",
+    "Nobody with water on their floor leaves a voicemail.",
+    "Emergency callers don't leave voicemails. They call the next plumber.",
+    "How many emergency jobs did you lose this month because nobody picked up?",
+    "The after-hours calls you missed went straight to the shop down the road."
+  ],
+  "hook_type": "truth",
+  "headline": "Nobody with water on their floor leaves a voicemail.",
+  "caption": "They hang up and call the next plumber on Google.\n\nWhen a pipe bursts at night, the shop that picks up gets the job. If your line goes to voicemail, that ticket goes down the street.\n\nWe built Pipeline Reception to cover the calls your crew can't get to after hours. It picks up right away, gets the job details, and gets the emergency on your board.\n\nWe can get you set up in a day. Book a demo at pipelinereception.com.",
+  "hashtags": [
+    "#plumbingbusiness",
+    "#plumber",
+    "#plumbingcontractor",
+    "#plumbinglife",
+    "#homeservices",
+    "#tradesbusiness"
+  ],
+  "format": "photo",
+  "local": false,
+  "kind": "ad",
+  "art_style": "photo",
+  "theme": "dark",
+  "photo": "pexels-jimmy-liao-3615017-17063686.jpg",
+  "slot": "2027-01-01 12:00",
+  "images": [
+    "photo.jpg"
+  ]
+}
